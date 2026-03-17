@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session Token Setter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Session Token</h1>
+    <p class="subtitle">Paste your token to set it in sessionStorage</p>
+    <div class="input-group">
+      <input type="text" id="tokenInput" placeholder="Paste session token here…" autocomplete="off" spellcheck="false">
+    </div>
+    <button id="setBtn" disabled>Set Token</button>
+    <div id="status" class="status hidden"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
